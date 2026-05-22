@@ -1,0 +1,9 @@
+{
+  "_comment": "Filled in by the PTW operator during the session. Values come from the operator's own notes or manager. If any value contains <<...>>, the conversion levers (/ask-pete, 14-day check-in, 30-day check-in) will fail loudly rather than spam a misconfigured target. DO NOT commit this file with real values — it lives in ~/Antigravity/ptw-onboard-config.json and is per-client.",
+  "operator_display_name": "<<OPERATOR_NAME>>",
+  "operator_slack_channel_id": "<<OPERATOR_SLACK_CONNECT_CHANNEL_ID>>",
+  "operator_email": "<<OPERATOR_EMAIL>>",
+  "client_display_name": "<<CLIENT_NAME_FOR_OPERATOR>>",
+  "expected_response_time": "usually within a business day",
+  "setup_date": "<<YYYY-MM-DD>>"
+}

@@ -1,0 +1,33 @@
+{
+  "_comment": "Universal permissions template for a non-developer SMB user running Antigravity. This guides pre-approvals for safe workspace pathways and common shell commands. In Antigravity's permissions system, these represent the pre-approved command patterns and file directories that cut down prompt fatigue while keeping the user's critical system files perfectly sandboxed.",
+  "permissions": {
+    "pre_approved_commands": [
+      "ls",
+      "pwd",
+      "date",
+      "echo",
+      "cat",
+      "head",
+      "find",
+      "git status",
+      "git diff",
+      "git log"
+    ],
+    "pre_approved_directories": {
+      "read": [
+        "~/Antigravity",
+        "~/.gemini/config/plugins/ptw-onboarding-plugin"
+      ],
+      "write": [
+        "~/Antigravity/memory",
+        "~/Antigravity-Backup/memory",
+        "~/Antigravity/commands"
+      ]
+    },
+    "mcp_integrations": [
+      "google-workspace/*",
+      "slack/*",
+      "chrome-devtools/*"
+    ]
+  }
+}
